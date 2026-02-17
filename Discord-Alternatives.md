@@ -1,3 +1,7 @@
+# Overview of Discord Alternatives
+Please note that some may be excluded because the authors don't consider them to be worthy options, and others because we don't know about them.
+Also note that a lot of this is very opinionated.
+
 ## Matrix
 
 ### Where?
