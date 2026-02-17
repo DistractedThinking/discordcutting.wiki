@@ -4,10 +4,10 @@ Also note that a lot of this is very opinionated.
 
 ## Matrix
 
-### What
+### What?
 A federated open-source protocol for decentralized chat that other organizations then build servers and clients on, with Element being the most prominent of them.
 
-### Who
+### Who?
 
 
 ### Why?
@@ -23,10 +23,10 @@ A federated open-source protocol for decentralized chat that other organizations
 
 ## Fluxer
 
-### What
+### What?
+Largely a discord clone, fully open-source and promising seamless self-hosting support
 
-
-### Who
+### Who?
 
 
 ### Why?
@@ -39,10 +39,10 @@ A federated open-source protocol for decentralized chat that other organizations
 
 ## Stoat (formerly Revolt)
 
-### What
+### What?
+Discord clone, but a lot of the reasons you'd use it instead of Discord don't work (yet)
 
-
-### Who
+### Who?
 
 
 ### Why?
@@ -55,10 +55,10 @@ A federated open-source protocol for decentralized chat that other organizations
 
 ## Root
 
-### What
+### What?
+Discord clone with emphasis on being a community-centric platform. Fully centralized and does not allow 18+ content.
 
-
-### Who
+### Who?
 
 
 ### Why?
@@ -72,10 +72,10 @@ A federated open-source protocol for decentralized chat that other organizations
 
 ## TeamSpeak
 
-### What
+### What?
+Classic voice-centric platform getting a full redesign with TS6. Primarily self-hosted.
 
-
-### Who
+### Who?
 
 
 ### Why?
@@ -89,10 +89,10 @@ A federated open-source protocol for decentralized chat that other organizations
 
 ## Rocket.chat
 
-### What
+### What?
+Hybrid of Discord and Slack, very commercial product. Can be self-hosted.
 
-
-### Who
+### Who?
 
 
 ### Why?
@@ -106,10 +106,10 @@ A federated open-source protocol for decentralized chat that other organizations
 
 ## Spacebar Chat
 
-### What
+### What?
 A full reverse-engineer effort of Discord with a focus on enabling additional functionality and decentralization while retaining as much compatibility with Discord as possible.
 
-### Who
+### Who?
 
 
 ### Why?
