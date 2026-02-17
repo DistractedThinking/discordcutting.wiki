@@ -4,10 +4,6 @@ Also note that a lot of this is very opinionated.
 
 ## Matrix
 
-### Where?
-[Main project](https://matrix.org/)
-
-[Element](https://element.io/en)
 ### What
 
 
@@ -19,6 +15,11 @@ Also note that a lot of this is very opinionated.
 
 ### Why not?
 
+
+### Where?
+[Main project](https://matrix.org/)
+
+[Element](https://element.io/en)
 
 ## Fluxer
 
@@ -33,11 +34,11 @@ Also note that a lot of this is very opinionated.
 
 ### Why not?
 
+### Where?
+[Here](https://fluxer.app/)
 
 ## Stoat (formerly Revolt)
 
-### Where?
-[Here](https://stoat.chat/)
 ### What
 
 
@@ -49,11 +50,11 @@ Also note that a lot of this is very opinionated.
 
 ### Why not?
 
+### Where?
+[Here](https://stoat.chat/)
 
 ## Root
 
-### Where?
-[Here](https://rootapp.com/)
 ### What
 
 
@@ -65,11 +66,12 @@ Also note that a lot of this is very opinionated.
 
 ### Why not?
 
+
+### Where?
+[Here](https://rootapp.com/)
 
 ## TeamSpeak
 
-### Where?
-[Here](https://www.teamspeak.com/)
 ### What
 
 
@@ -82,11 +84,28 @@ Also note that a lot of this is very opinionated.
 ### Why not?
 
 
+### Where?
+[Here](https://www.teamspeak.com/)
+
 ## Rocket.chat
+
+### What
+
+
+### Who
+
+
+### Why?
+
+
+### Why not?
+
 
 ### Where?
 [Here](https://rocket.chat/)
 
+## Spacebar Chat
+
 ### What
 
 
@@ -98,19 +117,6 @@ Also note that a lot of this is very opinionated.
 
 ### Why not?
 
-
-## Spacebar Chat
 
 ### Where?
 [Here](https://spacebar.chat/)
-### What
-
-
-### Who
-
-
-### Why?
-
-
-### Why not?
-
