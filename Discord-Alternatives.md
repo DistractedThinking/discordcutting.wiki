@@ -5,7 +5,7 @@ Also note that a lot of this is very opinionated.
 ## Matrix
 
 ### What
-
+A federated open-source protocol for decentralized chat that other organizations then build servers and clients on, with Element being the most prominent of them.
 
 ### Who
 
@@ -107,7 +107,7 @@ Also note that a lot of this is very opinionated.
 ## Spacebar Chat
 
 ### What
-
+A full reverse-engineer effort of Discord with a focus on enabling additional functionality and decentralization while retaining as much compatibility with Discord as possible.
 
 ### Who
 
