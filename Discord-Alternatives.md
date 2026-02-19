@@ -59,8 +59,8 @@ Development: a number of contributors have made commits on GitHub for some time 
 ### Why not?
 * None of their contact emails were contactable (attempted January 2025). 
 * Business case unclear - how will they maintain infrastructure, remain solvent, or turn a profit?
-* > Unclear how/when they will have to develop monetisation to cover basic costs + userbase appears hostile to any monetisation. 
-* > Lack of organisational resilience. 
+  * Unclear how/when they will have to develop monetisation to cover basic costs + userbase appears hostile to any monetisation. 
+  * Lack of organisational resilience. 
 * Website has sections that appear somewhat... young and attempting to appeal as being 'hip'. 
 * Issues with notifications, voice calls, lacks screensharing and video. 
 
