@@ -45,12 +45,24 @@ Largely a discord clone, fully open-source and promising seamless self-hosting s
 Discord clone, but a lot of the reasons you'd use it instead of Discord don't work (yet)
 
 ### Who?
+Revolt Platforms Ltd, a private limited company registered in February 2025 with 1 director, using a common proxy address. No open financial information. 
+This director is also listed as Data Protection Officer for Revolt; this appears to be largely a one-person operation on the corporate end. 
 
+Development: a number of contributors have made commits on GitHub for some time now. 
 
 ### Why?
-
+* Fairly functional Discord clone. 
+* Current active development. 
+* Available on different platforms. 
+* Some necessary features such as calls available now. 
 
 ### Why not?
+* None of their contact emails were contactable (attempted January 2025). 
+* Business case unclear - how will they maintain infrastructure, remain solvent, or turn a profit?
+* > Unclear how/when they will have to develop monetisation to cover basic costs + userbase appears hostile to any monetisation. 
+* > Lack of organisational resilience. 
+* Website has sections that appear somewhat... young and attempting to appeal as being 'hip'. 
+* Issues with notifications, voice calls, lacks screensharing and video. 
 
 ### Where?
 [Here](https://stoat.chat/)
