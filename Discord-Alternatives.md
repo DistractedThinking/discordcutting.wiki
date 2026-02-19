@@ -165,10 +165,12 @@ A full reverse-engineer effort of Discord with a focus on enabling additional fu
 
 
 ### Why?
-
+* Goal of feature parity with Discord. 
+* Decentralisation - self-hosting possible. 
 
 ### Why not?
-
+* No official client software. 
+* Fermi (unofficial client) does not appear to be able to connect to self-hosted instances (tested January 2025). 
 
 ### Where?
 [Here](https://spacebar.chat/)
